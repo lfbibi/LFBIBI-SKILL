@@ -1,0 +1,5 @@
+name: "hiwiki_github_store"
+title: "GitHub 开源软件商店（HiWiki）"
+description: "用 git.hiwiki.org 搜索和发现 GitHub 开源软件、按平台找安装包、核对版本与 SHA256、用镜像源加速下载、回溯历史版本；用户说找开源软件、某 GitHub 项目下载、GitHub 加速下载、开源软件排行榜时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

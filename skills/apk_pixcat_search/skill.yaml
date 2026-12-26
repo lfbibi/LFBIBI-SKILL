@@ -1,0 +1,5 @@
+name: "apk_pixcat_search"
+title: "APK 搜索器（PixCat）"
+description: "用 apk.pixcat.cn 的 MCP 接口跨 34 个来源搜索安卓应用、核对包名与版本、拿 APK 下载直链和 GitHub Release 资产；用户说搜 APK、找安卓应用下载、按包名找应用、某应用最新版下载链接时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "snap_video_download"
+title: "无水印视频下载（Snap）"
+description: "用 Muse 空间「无水印视频下载」（snap-video-by-monz）解析 TikTok、YouTube、Facebook、Bilibili、Instagram、X 的公开视频链接，选画质下载成 MP4 并管理历史；用户说无水印下载、下载这个视频、贴视频链接让下载时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
